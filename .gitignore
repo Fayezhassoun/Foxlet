@@ -1,0 +1,28 @@
+.build/
+.DS_Store
+.swiftpm/
+dist/
+*.xcuserstate
+xcuserdata/
+
+# Personal data and local build artifacts
+.env
+.env.*
+History.plist
+*.sqlite*
+*.db
+*.db-*
+Library.json
+Connections.json
+Agent Backups/
+Clients/
+Chat Workspaces/
+Bridge/
+Captures/
+Exports/
+*.key
+*.p12
+*.pem
+*.log
+*.zip
+*.app/
